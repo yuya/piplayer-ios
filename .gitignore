@@ -1,0 +1,9 @@
+# Xcode
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
+# XcodeGen が生成
+Piplayer/Info.plist
+PiplayerShare/Info.plist
